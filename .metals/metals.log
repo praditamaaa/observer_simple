@@ -1,0 +1,237 @@
+2026.05.11 16:58:01 INFO  Started: Metals version 1.6.7 in folders 'D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12' for client Visual Studio Code 1.119.0.
+2026.05.11 16:58:01 INFO  Memory monitor started
+2026.05.11 16:58:02 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.11 16:58:02 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.11 16:58:04 WARN  no build tool detected in workspace 'D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.05.11 16:58:04 WARN  Build server is not auto-connectable.
+2026.05.11 16:58:04 WARN  no build target for: D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java
+2026.05.11 16:58:05 WARN  Running javac-semanticdb failed for file:///D:/Kuliah%20POLBAN/SEMESTER%204/Analisis%20Dan%20Perancangan%20Perangkat%20Lunak%201/Praktikum/W12/Main.java. Output:
+
+2026.05.11 16:58:05 INFO  time: code lens generation in 1.08s
+2026.05.11 16:58:06 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.11 16:58:36 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.11 16:58:36 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.11 16:58:36 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.11 16:58:36 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 11, 2026 4:58:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+May 11, 2026 4:58:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12
+May 11, 2026 4:58:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+2026.05.11 16:58:39 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.11 16:58:40 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.11 16:58:40 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 11, 2026 4:58:46 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.11 16:58:46 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 11, 2026 4:58:48 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.11 16:58:48 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.11 20:11:19 INFO  Shutting down server
+2026.05.11 20:11:19 INFO  Memory monitor stopped
+2026.05.11 20:11:19 INFO  shutting down Metals
+2026.05.11 20:11:19 INFO  Exiting server
+2026.05.18 09:25:20 INFO  Started: Metals version 1.6.7 in folders 'D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12' for client Visual Studio Code 1.119.0.
+2026.05.18 09:25:20 INFO  Memory monitor started
+2026.05.18 09:25:20 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.18 09:25:21 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 18, 2026 9:25:21 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.05.18 09:25:21 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:22 WARN  no build tool detected in workspace 'D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.05.18 09:25:22 WARN  Build server is not auto-connectable.
+2026.05.18 09:25:22 WARN  no build target for: D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java
+2026.05.18 09:25:23 WARN  Running javac-semanticdb failed for file:///D:/Kuliah%20POLBAN/SEMESTER%204/Analisis%20Dan%20Perancangan%20Perangkat%20Lunak%201/Praktikum/W12/Main.java. Output:
+
+2026.05.18 09:25:23 INFO  time: code lens generation in 1.35s
+2026.05.18 09:25:23 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:23 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:27 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:27 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:27 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:27 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 18, 2026 9:25:27 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14
+May 18, 2026 9:25:27 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15
+May 18, 2026 9:25:27 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16
+2026.05.18 09:25:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:31 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:43 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:49 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:25:54 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:26:20 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:26:20 WARN  no build target for: D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java
+2026.05.18 09:26:20 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:26:20 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:26:20 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:26:20 INFO  Created report: Optional[file:///D:/Kuliah%20POLBAN/SEMESTER%204/Analisis%20Dan%20Perancangan%20Perangkat%20Lunak%201/Praktikum/W12/Main.java]
+2026.05.18 09:26:20 INFO  empty definition using pc, found symbol in pc: java/util/ArrayList# (full report at: "D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\.metals\.reports\metals-full\2026-05-18\r_empty-definition_09-26-21-026.md")
+2026.05.18 09:26:20 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:26:20 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:26:22 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:15 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:15 WARN  no build target for: D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java
+2026.05.18 09:27:15 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:15 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:15 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:16 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:19 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:46 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:46 WARN  no build target for: D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java
+2026.05.18 09:27:46 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:46 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:46 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:46 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:48 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:27:50 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:28:30 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:09 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:09 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:27 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:27 INFO  Created report: Optional[file:///D:/Kuliah%20POLBAN/SEMESTER%204/Analisis%20Dan%20Perancangan%20Perangkat%20Lunak%201/Praktikum/W12/Main.java]
+2026.05.18 09:30:27 INFO  empty definition using pc, found symbol in pc: java/lang/String# (full report at: "D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\.metals\.reports\metals-full\2026-05-18\r_empty-definition_09-30-27-886.md")
+2026.05.18 09:30:39 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:44 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:45 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:45 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:45 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:46 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:48 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:48 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:48 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:49 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:49 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:49 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:55 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:30:55 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:00 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:00 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:00 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:00 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:01 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:06 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:07 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:12 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:16 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:16 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:17 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:17 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:17 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:20 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:20 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:20 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:21 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:28 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:32 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:34 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:34 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:35 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:39 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:39 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:41 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:41 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:42 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:42 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:42 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:43 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:43 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:43 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:44 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:44 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:44 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:44 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:46 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:46 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:47 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:48 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:31:52 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:32:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:34:14 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:13 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:13 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:15 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:15 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:16 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:18 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:26 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:30 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:31 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:35:32 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:37:03 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:37:04 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:39:09 INFO  Shutting down server
+2026.05.18 09:39:09 INFO  Memory monitor stopped
+2026.05.18 09:39:09 INFO  shutting down Metals
+2026.05.18 09:39:09 INFO  Exiting server
+2026.05.18 09:39:24 INFO  Started: Metals version 1.6.7 in folders 'D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12' for client Visual Studio Code 1.119.0.
+2026.05.18 09:39:24 INFO  Memory monitor started
+2026.05.18 09:39:25 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.18 09:39:25 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:39:26 WARN  no build tool detected in workspace 'D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.05.18 09:39:26 WARN  Build server is not auto-connectable.
+2026.05.18 09:39:27 WARN  no build target for: D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java
+2026.05.18 09:39:28 WARN  Running javac-semanticdb failed for file:///D:/Kuliah%20POLBAN/SEMESTER%204/Analisis%20Dan%20Perancangan%20Perangkat%20Lunak%201/Praktikum/W12/Main.java. Output:
+
+May 18, 2026 9:39:29 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4
+2026.05.18 09:39:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.05.18 09:39:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:39:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:39:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 20
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19
+2026.05.18 09:39:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.05.18 09:39:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 21
+2026.05.18 09:39:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:39:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:39:29 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 26
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 27
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 29
+May 18, 2026 9:39:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 32
+2026.05.18 09:39:31 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:39:31 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
+2026.05.18 09:39:33 INFO  no build target found for D:\Kuliah POLBAN\SEMESTER 4\Analisis Dan Perancangan Perangkat Lunak 1\Praktikum\W12\Main.java. Using fallback presentation compiler.
